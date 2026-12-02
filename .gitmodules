@@ -242,10 +242,6 @@
 	path = moodle/public/mod/bigbluebuttonbn/extension/bnx
 	url = https://github.com/blindsidenetworks-ps/moodle-bbbext_bnx.git
 	branch = 1.1.x-release
-[submodule "moodle/public/admin/tool/monitoring"]
-	path = moodle/public/admin/tool/monitoring
-	url = https://github.com/daniil-berg/moodle-tool_monitoring.git
-	branch = main
 [submodule "moodle/public/admin/tool/opcache"]
 	path = moodle/public/admin/tool/opcache
 	url = https://github.com/moodle-an-hochschulen/moodle-tool_opcache.git
